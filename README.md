@@ -1,60 +1,38 @@
-## Overview
+# Industrial Engineering Coursework
 
-- This is an organized **<u>collection of study materials and assignments for IME subjects</u>** learned during undergraduate and graduate degree (* means got achieved an excellent grade).
+Study materials, assignments, and term projects from my B.S. and M.S. coursework in Industrial and Management Engineering.
+Courses marked with † were completed with an excellent grade.
 
-## Courses I've learned
+## Coursework
 
-### 📂 Data science
-
-- **Advanced machine learning (IEN4116)** *
--  **Algorithm (IEN3202)** *
-- **C Language (ACE1306)** *
-- **Computer programming (ACE1302)** *
-  - [Project *"Computer Programming Project"*.](./assets/2020-1-computer-programming/)
-- **Database (IEN2008)**
-  - [Project *"아이돌 공방신청 Database".*](/assets/2020-1-database/Final_presentation.pdf)
-- **Database design (IEN2201)** *
-- **Deep Learning (IEN3030)** *
-- **E-business (IEN3022)** *
-  - [Project *"Homepage introducing me".*](https://kwoongbae.github.io/ime-courses/assets/2022-2-ebusiness/)
-- **Industrial engineering experiment (IEN3024)** *
-- **Machine learning for graphs neural network (CSED703I)**
-- **Object oriented programming (ACE1307)** *
-- **Python programming (IEN2202)** *
-- **System Simulation (IEN3203)**
-
-### **📂 Finance**
-
-- **Economic engineering (IEN2012)** *
-- **Financial accounting (IMEN203)**
-- **Financial engineering (IEN4208)** *
-- **Financial statistics (STS4033)** *
-- **Integrated risk management (IMEN891G)**
-  - [Project *"Cyber-Nat: Cyber risks caused by Natural-Catastrophes".*](./assets/2023-2-integrated-risk-management/)
-- **Risk management (GFB3302)** *
-- **Corporate valuation with case study (IMEN891H)**
-  - [Project *"Value evaluation on cyber insurance companies".*](./assets/2024-2-corporate-valuation/Term_project_presentation_891H.pdf)
-
-### **📂 HCI**
-
-- **Ergonomics (IEN3301)** *
-  - [Project *"인간공학이 적용된 손전등".*](./assets/2021-1-ergonomics/Ergonomics_12190625.pdf)
-
-### **📂 Manufacturing**
-
-- **Smart manufacturing (IMEN529)** *
-
-### **📂 Optimization**
-
-- **Dynamic programming and application of reinforcement learning (IMEN764)**
-- **Operation research 1 (IEN2010)**
-- **Operation research 2 (IEN3016)**
-
-### **📂 Statistics**
-
-- **Applied stochastic processes (IMEN666)**
-- **Engineering statistics (IEN2111)**
-- **Mathematics for data science (IMEN891I))**
-- **Time series analysis (IMEN677)**
-  - [Project *"Prediction of Sunspot using Tiime-series models".*](./assets/2024-1-time-series/)
-
+| Area                                                                          | Course Title                                                                                                  | Course Code                                             | What I Learned                               |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | -------------------------------------------- |
+| Risk and Finance                                                              | [Corporate Valuation with Case Study](./assets/2024-2-corporate-valuation/Term_project_presentation_891H.pdf) | IMEN891H                                                | FCF (Free Cash Flow)                         |
+| [Integrated Risk Management](./assets/2023-2-integrated-risk-management/)     | IMEN891G                                                                                                      |                                                         |                                              |
+| Financial Accounting                                                          | IMEN203                                                                                                       |                                                         |                                              |
+| [Financial Statistics](./assets/2022-2-financial-statistics/) †               | STS4033                                                                                                       | Financial Derivative and Risk management                |                                              |
+| [Economic Engineering](./assets/2021-2-economic-engineering/) †               | IEN2012                                                                                                       | Comparing loan repayment plans with time value of money |                                              |
+| Financial Engineering †                                                       | IEN4208                                                                                                       | Financial Derivative                                    |                                              |
+| Risk Management †                                                             | GFB3302                                                                                                       | Risk management                                         |                                              |
+| Optimization                                                                  | [Dynamic Programming and Application of Reinforcement Learning](./assets/2023-2-dynamic-programming/)         | IMEN764                                                 | Solving sequential decisions with DP and MDP |
+| Operations Research 1                                                         | IEN2010                                                                                                       | Linear Programming                                      |                                              |
+| Operations Research 2                                                         | IEN3016                                                                                                       | Non-linear Programming (e.g., Newton's method, KKT)     |                                              |
+| Machine Learning                                                              | Machine Learning for Graph Neural Networks                                                                    | CSED703I                                                |                                              |
+| [Deep Learning](./assets/2021-2-deep-learning/) †                             | IEN3030                                                                                                       |                                                         |                                              |
+| Advanced Machine Learning †                                                   | IEN4116                                                                                                       |                                                         |                                              |
+| Statistics and Time Series                                                    | [Time Series Analysis](./assets/2024-1-time-series/)                                                          | IMEN677                                                 |                                              |
+| [Applied Stochastic Processes](./assets/2024-1-applied-stochastic-processes/) | IMEN666                                                                                                       | Poisson processes and renewal theory                    |                                              |
+| [Mathematics for Data Science](./assets/2023-2-ds-math/)                      | IMEN891I                                                                                                      | Linear algebra, probability and convex optimization     |                                              |
+| [Engineering Statistics](./assets/2022-2-engineering-statistics/)             | IEN2111                                                                                                       |                                                         |                                              |
+| Software and Data                                                             | [E-Business](https://kwoongbae.github.io/ime-courses/assets/2022-2-ebusiness/) †                              | IEN3022                                                 | HTML, CSS and JavaScript                     |
+| [Python Programming](./assets/2022-1-python-programming/) †                   | IEN2202                                                                                                       | Python                                                  |                                              |
+| [Computer Programming](./assets/2020-1-computer-programming/) †               | ACE1302                                                                                                       | C lang                                                  |                                              |
+| [Database](./assets/2020-1-database/Final_presentation.pdf)                   | IEN2008                                                                                                       | MS Access                                               |                                              |
+| [Object-Oriented Programming](./assets/2020-1-object-oriented-programming/) † | ACE1307                                                                                                       | C++                                                     |                                              |
+| Algorithms †                                                                  | IEN3202                                                                                                       |                                                         |                                              |
+| C Language †                                                                  | ACE1306                                                                                                       | C ++                                                    |                                              |
+| Database Design †                                                             | IEN2201                                                                                                       | RDB                                                     |                                              |
+| System Simulation                                                             | IEN3203                                                                                                       | Simulation modeling with Arena                          |                                              |
+| Industrial Engineering Experiment †                                           | IEN3024                                                                                                       |                                                         |                                              |
+| Others                                                                        | Smart Manufacturing †                                                                                         | IMEN529                                                 |                                              |
+| [Ergonomics](./assets/2021-1-ergonomics/Ergonomics_12190625.pdf) †            | IEN3301                                                                                                       |                                                         |                                              |
